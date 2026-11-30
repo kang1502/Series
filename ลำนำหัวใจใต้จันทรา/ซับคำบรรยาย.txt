@@ -1,0 +1,14 @@
+
+ <!--🎦🎦🎦--> 
+  <track kind="captions" label="ไทย" srclang="th" src="ลำนำหัวใจใต้จันทรา/Ep.QQ/tha.vtt">
+  <track kind="captions" label="English" srclang="eng" src="ลำนำหัวใจใต้จันทรา/Ep.QQ/eng.vtt">
+  <track kind="captions" label="Arabic" srclang="ara" src="ลำนำหัวใจใต้จันทรา/Ep.QQ/ara.vtt">
+  <track kind="captions" label="Indonesia" srclang="ind" src="ลำนำหัวใจใต้จันทรา/Ep.QQ/ind.vtt">
+  <track kind="captions" label="Japanese" srclang="jpn" src="ลำนำหัวใจใต้จันทรา/Ep.QQ/jpn.vtt">
+  <track kind="captions" label="Malay" srclang="may" src="ลำนำหัวใจใต้จันทรา/Ep.QQ/may.vtt">
+  <track kind="captions" label="Portuguese " srclang="por" src="ลำนำหัวใจใต้จันทรา/Ep.QQ/por.vtt">
+  <track kind="captions" label="Spanish " srclang="spa" src="ลำนำหัวใจใต้จันทรา/Ep.QQ/spa.vtt">
+ <track kind="captions" label="Vietnamese" srclang="vie" src="ลำนำหัวใจใต้จันทรา/Ep.QQ/vie.vtt">
+  <track kind="captions" label="Chinese Simplified" srclang="zh-hans" src="ลำนำหัวใจใต้จันทรา/Ep.QQ/chi.vtt">
+  <track kind="captions" label="Chinese Traditional" srclang="zh-hant" src="ลำนำหัวใจใต้จันทรา/Ep.QQ/chi_1.vtt">
+  <!----->
