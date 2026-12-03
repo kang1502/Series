@@ -1,0 +1,16 @@
+
+ <!--🎦🎦🎦--> 
+  <track kind="captions" label="ไทย" srclang="th" src="สองนครสิบห้าวัน/Ep.QQ/tha.vtt">
+  <track kind="captions" label="English" srclang="eng" src="สองนครสิบห้าวัน/Ep.QQ/eng.vtt">
+  <track kind="captions" label="French" srclang="fre" src="สองนครสิบห้าวัน/Ep.QQ/fre.vtt">
+  <track kind="captions" label="Indonesia" srclang="ind" src="สองนครสิบห้าวัน/Ep.QQ/ind.vtt">
+  <track kind="captions" label="Japanese" srclang="jpn" src="สองนครสิบห้าวัน/Ep.QQ/jpn.vtt">
+  <track kind="captions" label="Korean" srclang="kor" src="สองนครสิบห้าวัน/Ep.QQ/kor.vtt">
+  <track kind="captions" label="Malay" srclang="may" src="สองนครสิบห้าวัน/Ep.QQ/may.vtt">
+  <track kind="captions" label="Portuguese " srclang="por" src="สองนครสิบห้าวัน/Ep.QQ/por.vtt">
+  <track kind="captions" label="Spanish " srclang="spa" src="สองนครสิบห้าวัน/Ep.QQ/spa.vtt">
+ <track kind="captions" label="Vietnamese" srclang="vie" src="สองนครสิบห้าวัน/Ep.QQ/vie.vtt">
+  <track kind="captions" label="Arabic" srclang="ara" src="สองนครสิบห้าวัน/Ep.QQ/ara.vtt">
+  <track kind="captions" label="Chinese Simplified" srclang="zh-hans" src="สองนครสิบห้าวัน/Ep.QQ/chi.vtt">
+  <track kind="captions" label="Chinese Traditional" srclang="zh-hant" src="สองนครสิบห้าวัน/Ep.QQ/chi_1.vtt">
+  <!----->
