@@ -1,0 +1,12 @@
+
+ <!--🎦🎦🎦--> 
+  <track kind="captions" label="ไทย" srclang="th" src="บุปผาในห้วงฝัน/Ep.QQ/tha.vtt">
+  <track kind="captions" label="English" srclang="eng" src="บุปผาในห้วงฝัน/Ep.QQ/eng.vtt">
+  <track kind="captions" label="Indonesia" srclang="ind" src="บุปผาในห้วงฝัน/Ep.QQ/ind.vtt">
+  <track kind="captions" label="Korean" srclang="kor" src="บุปผาในห้วงฝัน/Ep.QQ/kor.vtt">
+  <track kind="captions" label="Malay" srclang="may" src="บุปผาในห้วงฝัน/Ep.QQ/may.vtt">
+  <track kind="captions" label="Portuguese " srclang="por" src="บุปผาในห้วงฝัน/Ep.QQ/por.vtt">
+  <track kind="captions" label="Spanish " srclang="spa" src="บุปผาในห้วงฝัน/Ep.QQ/spa.vtt">
+ <track kind="captions" label="Vietnamese" srclang="vie" src="บุปผาในห้วงฝัน/Ep.QQ/vie.vtt">
+  <track kind="captions" label="Chinese" srclang ="zh" src="บุปผาในห้วงฝัน/Ep.QQ/chi.vtt">
+  <!----->
