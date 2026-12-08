@@ -1,0 +1,14 @@
+
+ <!--🎦🎦🎦--> 
+  <track kind="captions" label="ไทย" srclang="th" src="ศึกชิงมณีศักดิ์สิทธิ์/Ep.QQ/tha.vtt">
+  <track kind="captions" label="English" srclang="eng" src="ศึกชิงมณีศักดิ์สิทธิ์/Ep.QQ/eng.vtt">
+  <track kind="captions" label="French" srclang="fre" src="ศึกชิงมณีศักดิ์สิทธิ์/Ep.QQ/fre.vtt">
+  <track kind="captions" label="German" srclang="ger" src="ศึกชิงมณีศักดิ์สิทธิ์/Ep.QQ/ger.vtt">
+  <track kind="captions" label="Hindi" srclang="hin" src="ศึกชิงมณีศักดิ์สิทธิ์/Ep.QQ/hin.vtt">
+  <track kind="captions" label="Indonesia" srclang="ind" src="ศึกชิงมณีศักดิ์สิทธิ์/Ep.QQ/ind.vtt">
+  <track kind="captions" label="Japanese" srclang="jpn" src="ศึกชิงมณีศักดิ์สิทธิ์/Ep.QQ/jpn.vtt">
+  <track kind="captions" label="Korean" srclang="kor" src="ศึกชิงมณีศักดิ์สิทธิ์/Ep.QQ/kor.vtt">
+  <track kind="captions" label="Malay" srclang="may" src="ศึกชิงมณีศักดิ์สิทธิ์/Ep.QQ/may.vtt">
+  <track kind="captions" label="Portuguese (Brazil)" srclang="por" src="ศึกชิงมณีศักดิ์สิทธิ์/Ep.QQ/por.vtt">
+  <track kind="captions" label="Turkish" srclang="tur" src="ศึกชิงมณีศักดิ์สิทธิ์/Ep.QQ/tur.vtt">
+  <!----->
