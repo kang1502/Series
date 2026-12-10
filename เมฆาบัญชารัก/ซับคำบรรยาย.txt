@@ -1,0 +1,15 @@
+
+ <!--🎦🎦🎦--> 
+  <track kind="captions" label="ไทย" srclang="th" src="เมฆาบัญชารัก/Ep.QQ/tha.vtt">
+  <track kind="captions" label="English" srclang="eng" src="เมฆาบัญชารัก/Ep.QQ/eng.vtt">
+  <track kind="captions" label="French" srclang="fre" src="เมฆาบัญชารัก/Ep.QQ/fre.vtt">
+  <track kind="captions" label="Indonesia" srclang="ind" src="เมฆาบัญชารัก/Ep.QQ/ind.vtt">
+  <track kind="captions" label="Japanese" srclang="jpn" src="เมฆาบัญชารัก/Ep.QQ/jpn.vtt">
+  <track kind="captions" label="Korean" srclang="kor" src="เมฆาบัญชารัก/Ep.QQ/kor.vtt">
+  <track kind="captions" label="Malay" srclang="may" src="เมฆาบัญชารัก/Ep.QQ/may.vtt">
+  <track kind="captions" label="Portuguese" srclang="por" src="เมฆาบัญชารัก/Ep.QQ/por.vtt">
+  <track kind="captions" label="Spanish" srclang="spa" src="เมฆาบัญชารัก/Ep.QQ/spa.vtt">
+  <track kind="captions" label="Arabic" srclang="ara" src="เมฆาบัญชารัก/Ep.QQ/ara.vtt">
+  <track kind="captions" label="Chinese Simplified" srclang="zh-hans-cn" src="เมฆาบัญชารัก/Ep.QQ/chi.vtt">
+  <track kind="captions" label="Chinese Traditional" srclang="zh-hant-hk" src="เมฆาบัญชารัก/Ep.QQ/chi_1.vtt">
+  <!----->
