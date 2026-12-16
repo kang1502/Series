@@ -40,7 +40,7 @@ https://hugh.cdn.rumble.cloud/video/fwe2/88/s8/2/k/J/c/a/kJcaB.aaa.mkv
 https://hugh.cdn.rumble.cloud/video/fwe2/37/s8/2/2/c/x/a/2cxaB.aaa.mkv
 https://hugh.cdn.rumble.cloud/video/fww1/9c/s8/2/E/7/Q/a/E7QaB.aaa.mkv
 https://hugh.cdn.rumble.cloud/video/fww1/10/s8/2/g/U/_/a/gU_aB.aaa.mkv
-https://hugh.cdn.rumble.cloud/video/fww1/7b/s8/2/8/w/u/b/8wubB.aaa.mkv
+https://hugh.cdn.rumble.cloud/video/fww1/91/s8/2/a/F/6/o/aF6oB.aaa.mkv
 https://hugh.cdn.rumble.cloud/video/fwe2/c6/s8/2/8/q/Q/b/8qQbB.aaa.mkv
 https://hugh.cdn.rumble.cloud/video/fwe2/63/s8/2/K/t/Q/b/KtQbB.aaa.mkv
 https://hugh.cdn.rumble.cloud/video/fww1/22/s8/2/0/t/Q/b/0tQbB.aaa.mkv
@@ -93,7 +93,7 @@ see.you.again.cs1@
 40 https://rumble.com/embed/v7fkp8g/?pub=4ogte0
 41 https://rumble.com/embed/v7fmg2w/?pub=4ogte0
 42 https://rumble.com/embed/v7fo9sg/?pub=4ogte0
-43 https://rumble.com/embed/v7fq30m/?pub=4ogte0
+43 https://rumble.com/embed/v7huh1m/?pub=4ogte0
 44 https://rumble.com/embed/v7fs092/?pub=4ogte0
 45 https://rumble.com/embed/v7fs0dq/?pub=4ogte0
 46 https://rumble.com/embed/v7fs0e6/?pub=4ogte0
