@@ -1,0 +1,8 @@
+
+ <!--🎦🎦🎦--> 
+  <track kind="captions" label="ไทย" srclang="th" src="ปราบพยศคุณชายเสเพล/Ep.QQ/tha.vtt">
+  <track kind="captions" label="English" srclang="eng" src="ปราบพยศคุณชายเสเพล/Ep.QQ/eng.vtt">
+  <track kind="captions" label="Indonesia" srclang="ind" src="ปราบพยศคุณชายเสเพล/Ep.QQ/ind.vtt">
+  <track kind="captions" label="Malay" srclang="may" src="ปราบพยศคุณชายเสเพล/Ep.QQ/may.vtt">
+  <track kind="captions" label="Chinese Simplified" srclang="zh-hans-cn" src="ปราบพยศคุณชายเสเพล/Ep.QQ/chi.vtt">
+  <!----->
