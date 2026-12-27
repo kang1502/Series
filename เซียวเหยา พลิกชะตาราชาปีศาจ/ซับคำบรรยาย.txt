@@ -1,0 +1,17 @@
+
+ <!--🎦🎦🎦--> 
+  <track kind="captions" label="ไทย" srclang="th" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/tha.vtt">
+  <track kind="captions" label="English" srclang="eng" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/eng.vtt">
+  <track kind="captions" label="French" srclang="fre" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/fre.vtt">
+  <track kind="captions" label="German" srclang="ger" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/ger.vtt">
+  <track kind="captions" label="Indonesia" srclang="ind" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/ind.vtt">
+  <track kind="captions" label="Japanese" srclang="jpn" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/jpn.vtt">
+  <track kind="captions" label="Korean" srclang="kor" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/kor.vtt">
+  <track kind="captions" label="Malay" srclang="may" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/may.vtt">
+  <track kind="captions" label="Portuguese" srclang="por" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/por.vtt">
+  <track kind="captions" label="Spanish (Latin America)" srclang="spa" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/spa.vtt">
+  <track kind="captions" label="Vietnamese" srclang="vie" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/vie.vtt">
+  <track kind="captions" label="Arabic" srclang="ara" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/ara.vtt">
+  <track kind="captions" label="Chinese Simplified" srclang="zh-hans-cn" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/chi.vtt">
+  <track kind="captions" label="Chinese Traditional" srclang="zh-hant-tw" src="เซียวเหยา พลิกชะตาราชาปีศาจ/Ep.QQ/chi_1.vtt">
+  <!----->
