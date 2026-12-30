@@ -1,0 +1,13 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-ALLOW-CACHE:YES
+#EXT-X-STREAM-INF:BANDWIDTH=4106000,RESOLUTION=1920x1080,CLOSED-CAPTIONS=NONE
+https://hugh.cdn.rumble.cloud/video/fwe2/cc/s8/2/c/r/m/u/crmuB.haa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=1418789888-1418817822
+#EXT-X-STREAM-INF:BANDWIDTH=2134000,RESOLUTION=1280x720,CLOSED-CAPTIONS=NONE
+https://hugh.cdn.rumble.cloud/video/fwe2/cc/s8/2/c/r/m/u/crmuB.gaa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=737686528-737714279
+#EXT-X-STREAM-INF:BANDWIDTH=1052000,RESOLUTION=854x480,CLOSED-CAPTIONS=NONE
+https://hugh.cdn.rumble.cloud/video/fwe2/cc/s8/2/c/r/m/u/crmuB.caa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=363679232-363706890
+#EXT-X-STREAM-INF:BANDWIDTH=674000,RESOLUTION=640x360,CLOSED-CAPTIONS=NONE
+https://hugh.cdn.rumble.cloud/video/fwe2/cc/s8/2/c/r/m/u/crmuB.baa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=233143808-233171375
+#EXT-X-STREAM-INF:BANDWIDTH=222000,RESOLUTION=640x360,CLOSED-CAPTIONS=NONE
+https://hugh.cdn.rumble.cloud/video/fwe2/cc/s8/2/c/r/m/u/crmuB.oaa.tar?r_file=chunklist.m3u8&r_type=application%2Fvnd.apple.mpegurl&r_range=76919296-76946521
